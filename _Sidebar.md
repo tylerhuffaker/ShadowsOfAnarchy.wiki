@@ -1,4 +1,4 @@
-# Sidebar
+# Info that you may need
 
 ## Development Builds
 - **Current Dev Build: 0.0.0.3**
