@@ -11,5 +11,5 @@
 - Assumed Testing Date: 12/01/24
 - **XBOX ALPHA TESTING**
 - TBD
-- **Playstation Status**
+- **PLAYSTATION STATUS**
 - Currently, PlayStation has not yet given any approval for the game getting developed for PS5.
