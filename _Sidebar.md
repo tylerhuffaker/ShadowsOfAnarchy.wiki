@@ -1,5 +1,6 @@
 # Info that you may need
-
+## Donate to the Project
+- Donate [here](https://www.paypal.com/donate/?business=58Y5N2JJK8W6N&no_recurring=0&item_name=Shadows+of+Anarchy+Game+Development&currency_code=USD)
 ## Development Builds
 - **Current Dev Build: 0.0.0.3**
   - Available Now
