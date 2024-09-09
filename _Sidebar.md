@@ -2,11 +2,11 @@
 ## Donate to the Project
 - Donate [here](https://www.paypal.com/donate/?business=58Y5N2JJK8W6N&no_recurring=0&item_name=Shadows+of+Anarchy+Game+Development&currency_code=USD)
 ## Development Builds
-- **Current Dev Build: 0.0.0.3**
+- **Current Dev Build: 0.0.0.4**
   - Available Now
 
-- **Next Dev Build: 0.0.0.4**
-  - Release Date: _September 7_
+- **Next Dev Build: 0.0.0.5**
+  - Release Date: _TBD_
 ## Alpha Testing
 - **PC ONLY ALPHA TESTING**
 - Assumed Testing Date: _12/01/24_
