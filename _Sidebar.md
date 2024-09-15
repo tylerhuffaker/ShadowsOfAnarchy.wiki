@@ -1,4 +1,6 @@
 # Info that you may need
+## Learn about the project
+- Learn [here](tylerhuffaker.github.io/shadows/index.html)
 ## Donate to the Project
 - Donate [here](https://tylerhuffaker.github.io/shadows/donate.html)
 ## Development Builds
